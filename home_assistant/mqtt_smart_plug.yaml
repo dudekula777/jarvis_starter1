@@ -1,0 +1,10 @@
+switch:
+  - platform: mqtt
+    name: "Living Room Plug 1"
+    state_topic: "home/living/plug1/state"
+    command_topic: "home/living/plug1/set"
+    payload_on: "ON"
+    payload_off: "OFF"
+    optimistic: false
+    qos: 0
+    retain: true

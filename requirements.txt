@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+paho-mqtt
+openai
+sounddevice
+numpy
+pyttsx3
+pvporcupine
+TTS
+python-dotenv
+soundfile
+requests
